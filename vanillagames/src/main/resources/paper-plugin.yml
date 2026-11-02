@@ -1,0 +1,8 @@
+name: VanillaGames
+version: $version
+main: nl.mingull.vanillagames.VanillaGamesPlugin
+api-version: "26.3"
+load: STARTUP
+authors: [Mingull]
+description: "VanillaGames - Mingull's Vanilla Games Plugin"
+bootstrapper: nl.mingull.vanillagames.VanillaGamesBootstrap
