@@ -1,7 +1,7 @@
 package nl.mingull.vanillagames
 
-import nl.mingull.core.managerKit.Manager
-import nl.mingull.core.menuKit.MenuManager
+import dev.mingull.core.managerKit.Manager
+import dev.mingull.core.menuKit.MenuManager
 import java.io.File
 import java.util.logging.Logger
 import nl.mingull.vanillagames.messages.Messages

@@ -29,7 +29,8 @@ dependencies {
     compileOnly(libs.paper.api)
     compileOnly(libs.placeholderapi)
     implementation(libs.adventure.api)
-    implementation(project(":core"))
+    implementation(project(":core-old"))
+    implementation(project(":framework"))
         
     // Use JUnit Jupiter for testing.
     testImplementation(libs.junit.jupiter)
