@@ -3,11 +3,10 @@ package nl.mingull.vanillagames.commands.admin
 import com.mojang.brigadier.Command
 import com.mojang.brigadier.builder.LiteralArgumentBuilder
 import com.mojang.brigadier.context.CommandContext
+import dev.mingull.core.menuKit.MenuManager
 import io.papermc.paper.command.brigadier.CommandSourceStack
 import io.papermc.paper.command.brigadier.Commands
 import net.kyori.adventure.text.minimessage.MiniMessage
-import nl.mingull.core.menuKit.MenuManager
-import nl.mingull.core.menuKit.PaginatedMenu
 import nl.mingull.vanillagames.abstractions.PaperCommand
 import nl.mingull.vanillagames.menus.TestPagination
 import org.bukkit.entity.Player

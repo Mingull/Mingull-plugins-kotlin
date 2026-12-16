@@ -2,11 +2,11 @@ package nl.mingull.vanillagames.menus
 
 import net.kyori.adventure.text.Component
 import net.kyori.adventure.text.minimessage.MiniMessage
-import nl.mingull.core.menuKit.Icon
-import nl.mingull.core.menuKit.Menu
-import nl.mingull.core.menuKit.PlayerMenuController
-import nl.mingull.core.menuKit.Rows
-import nl.mingull.core.menuKit.utils.BorderType
+import dev.mingull.core.menuKit.Icon
+import dev.mingull.core.menuKit.Menu
+import dev.mingull.core.menuKit.PlayerMenuController
+import dev.mingull.core.menuKit.Rows
+import dev.mingull.core.menuKit.utils.BorderType
 import org.bukkit.Material
 
 class TestMenu(playerMenuController: PlayerMenuController) : Menu(playerMenuController) {

@@ -2,16 +2,13 @@ package nl.mingull.vanillagames.menus
 
 import net.kyori.adventure.text.Component
 import net.kyori.adventure.text.minimessage.MiniMessage
-import nl.mingull.core.menuKit.Icon
-import nl.mingull.core.menuKit.PaginatedMenu
-import nl.mingull.core.menuKit.PlayerMenuController
-import nl.mingull.core.menuKit.utils.BorderType
+import dev.mingull.core.menuKit.Icon
+import dev.mingull.core.menuKit.PaginatedMenu
+import dev.mingull.core.menuKit.PlayerMenuController
+import dev.mingull.core.menuKit.utils.BorderType
 import org.bukkit.Bukkit
 import org.bukkit.Material
 import org.bukkit.inventory.meta.SkullMeta
-import java.net.MalformedURLException
-import java.net.URI
-import java.util.UUID
 
 class TestPagination(playerMenuController: PlayerMenuController) : PaginatedMenu(playerMenuController) {
     init {
